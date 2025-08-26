@@ -4,8 +4,8 @@
     A simple Chat-Bot written in Pyrogram using Mongodb.
 </h4>
 <p align="center">
-    <a href="https://t.me/TheYukki"> Support Channel </a> •
-    <a href="https://t.me/YukkiSupport"> Support Chat </a> 
+    <a href="https://t.me/EBD_QN"> Support Channel </a> •
+    <a href="https://t.me/EBD_QN_CHAT"> Support Chat </a> 
 </p>
     
 
